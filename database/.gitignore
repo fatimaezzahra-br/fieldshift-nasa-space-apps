@@ -1,0 +1,4 @@
+*.sqlite*
+.env
+.env.backup
+.env.production
